@@ -1,0 +1,136 @@
+/* =========================================
+   Modern Table Styling 
+========================================= */
+
+/* แนะนำให้เอาคลาส .table-wrapper ไปหุ้มแท็ก <table> ใน HTML ของคุณ */
+.table-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 15px;
+    color: #475569; /* สีเทาเข้ม อ่านสบายตา */
+}
+
+th {
+    background-color: #006664;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.05em; /* เพิ่มระยะห่างตัวอักษรนิดนึงให้ดูพรีเมียม */
+    border: none;
+}
+
+/* ลบเส้นกรอบแนวตั้ง ใช้แค่เส้นคั่นแนวนอนอ่อนๆ */
+td {
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* เอาเส้นขอบล่างสุดของตารางออก */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* สลับสีแถวให้อ่อนลง ไม่ตัดกันแรงเกินไป */
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* ปรับสีตอน Hover ให้นุ่มนวลขึ้น */
+tr {
+    transition: background-color 0.2s ease-in-out;
+}
+tr:hover {
+    background-color: #f0fdfa; /* สี Teal อ่อนๆ */
+}
+
+/* =========================================
+   Interactive Elements & Icons 
+========================================= */
+
+.score {
+    font-weight: 500;
+}
+
+.icon-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon {
+    color: #64748b;
+    background: #ffffff;
+    border-radius: 50%;
+    font-size: 16px;
+    padding: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.icon:hover {
+    color: #ef4444; /* ปรับสีแดงให้ดูทันสมัยขึ้น */
+    transform: scale(1.15) translateY(-2px); /* เด้งขึ้นนิดๆ ให้ดูมีมิติ */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* =========================================
+   Utility Classes 
+========================================= */
+
+/* ปรับสีพื้นหลังให้เป็น Gradient อ่อนๆ เพื่อความสวยงาม */
+.bg-container {
+    background: linear-gradient(135deg, #00beb5 0%, #009e96 100%);
+    color: #ffffff;
+}
+
+.text-container {
+    color: #00beb5;
+}
+
+.text-hover {
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.text-hover:hover {
+    color: #fef08a; /* สีเหลืองอ่อนพาสเทล ดูไม่แสบตา */
+    text-decoration: none;
+}
+
+.round {
+    border-radius: 10px; /* เพิ่มความมนให้มากขึ้นนิดนึง */
+}
+
+/* =========================================
+   Responsive 
+========================================= */
+
+@media only screen and (min-width: 768px) {
+    th {
+        font-size: 14px;
+        padding: 16px 20px;
+    }
+    td {
+        font-size: 16px;
+        padding: 16px 20px;
+    }
+}
